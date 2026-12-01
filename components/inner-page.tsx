@@ -1,7 +1,5 @@
 import Link from "next/link";
 import { appUrl } from "@/lib/config";
-import { NotificationLink } from "@/components/notifications";
-
 export function InnerPage({
   breadcrumb,
   title,
@@ -25,7 +23,7 @@ export function InnerPage({
           <p className="eyebrow">{eyebrow}</p>
           <h1>{title}</h1>
           <p className="section-lead">{description}</p>
-          <NotificationLink className="button" href={appUrl} message="Opening Propingo workspace..." delay>Get started</NotificationLink>
+          <a className="button" href={appUrl}>Get started</a>
         </div>
       </section>
       <section className="section">

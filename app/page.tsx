@@ -5,7 +5,6 @@ import { WorkflowDemo } from "@/components/workflow-demo";
 import { Pricing } from "@/components/pricing";
 import { Faq } from "@/components/faq";
 import { appUrl } from "@/lib/config";
-import { NotificationLink } from "@/components/notifications";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -27,7 +26,7 @@ export default function Home() {
               and build powerful chatbots — all from one platform.
             </p>
             <div className="actions">
-              <NotificationLink className="button" href={appUrl} message="Opening Propingo to get started..." delay>Get started</NotificationLink>
+              <a className="button" href={appUrl}>Get started</a>
               <Link className="text-link" href="/features">Explore features</Link>
             </div>
           </div>
@@ -106,7 +105,7 @@ export default function Home() {
             <p className="eyebrow">Start with Propingo</p>
             <h2>Bring every customer conversation closer.</h2>
           </div>
-          <NotificationLink className="button button-light" href={appUrl} message="Opening Propingo to get started..." delay>Get started</NotificationLink>
+          <a className="button button-light" href={appUrl}>Get started</a>
         </div>
       </section>
     </main>

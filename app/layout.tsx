@@ -4,8 +4,6 @@ import "./globals.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { brand } from "@/lib/config";
-import { NotificationProvider } from "@/components/notifications";
-
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope" });
 
 export const metadata: Metadata = {
@@ -35,7 +33,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={manrope.variable}>
       <body>
-        <NotificationProvider>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -71,7 +68,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         {children}
         <Footer />
-        </NotificationProvider>
       </body>
     </html>
   );

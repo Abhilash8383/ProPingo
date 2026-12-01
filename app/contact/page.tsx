@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { appUrl } from "@/lib/config";
-import { NotificationLink } from "@/components/notifications";
-
 export const metadata: Metadata = {
   title: "Contact",
   description: "Get started with the Propingo WhatsApp Business API platform.",
@@ -18,7 +16,7 @@ export default function ContactPage() {
           <p className="eyebrow">Get started</p>
           <h1>Move your WhatsApp conversations into Propingo.</h1>
           <p className="section-lead">Open the application workspace to create an account or access your existing account.</p>
-          <NotificationLink className="button" href={appUrl} message="Opening the Propingo application..." delay>Open Propingo</NotificationLink>
+          <a className="button" href={appUrl}>Open Propingo</a>
         </div>
       </section>
       <section className="section">

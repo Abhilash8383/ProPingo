@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { useToast } from "@/components/notifications";
-
 const campaigns = [
   { name: "Weekend sale", sent: "2,400", delivered: 88, read: 62, replied: 13 },
   { name: "Order updates", sent: "1,850", delivered: 96, read: 78, replied: 21 },
@@ -11,7 +9,6 @@ const campaigns = [
 
 export function CampaignDemo() {
   const [active, setActive] = useState(0);
-  const notify = useToast();
   const campaign = campaigns[active];
   return (
     <div className="container campaign-grid">
@@ -21,7 +18,7 @@ export function CampaignDemo() {
         <p className="section-lead">Choose a campaign and track delivered, read and replied rates for each customer audience.</p>
         <div className="campaign-tabs" role="tablist" aria-label="Sample campaigns">
           {campaigns.map((item, index) => (
-            <button type="button" role="tab" aria-selected={active === index} key={item.name} onClick={() => { setActive(index); notify(`${item.name} campaign selected`); }}>
+            <button type="button" role="tab" aria-selected={active === index} key={item.name} onClick={() => setActive(index)}>
               {item.name}
             </button>
           ))}

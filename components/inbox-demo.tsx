@@ -2,8 +2,6 @@
 
 import { useState } from "react";
 import { CheckCheck, MoreHorizontal, Search } from "lucide-react";
-import { useToast } from "@/components/notifications";
-
 const conversations = [
   {
     name: "Priya Shah",
@@ -40,7 +38,7 @@ const conversations = [
 
 export function InboxDemo() {
   const [active, setActive] = useState(0);
-  const notify = useToast();
+  const [sent, setSent] = useState(false);
   const conversation = conversations[active];
   return (
     <div className="inbox-demo" aria-label="Interactive Propingo inbox demo">
@@ -52,7 +50,7 @@ export function InboxDemo() {
         <aside className="conversation-list">
           <div className="conversation-search"><Search size={14} /><span>Search</span></div>
           {conversations.map((item, index) => (
-            <button type="button" key={item.name} className={index === active ? "conversation active" : "conversation"} onClick={() => { setActive(index); notify(`Opened conversation with ${item.name}`); }}>
+            <button type="button" key={item.name} className={index === active ? "conversation active" : "conversation"} onClick={() => { setActive(index); setSent(false); }}>
               <span className="avatar">{item.initials}</span>
               <span className="conversation-copy"><b>{item.name}</b><small>{item.preview}</small></span>
               <time>{item.time}</time>
@@ -72,8 +70,9 @@ export function InboxDemo() {
                 {direction === "out" && <small>10:{41 + index} <CheckCheck size={12} /></small>}
               </div>
             ))}
+            {sent && <div className="chat-message out">Thanks, I’ll update that for you.<small>10:44 <CheckCheck size={12} /></small></div>}
           </div>
-          <div className="chat-compose"><span>Write a reply...</span><button type="button" onClick={() => notify("Demo reply prepared successfully")}>Send</button></div>
+          <div className="chat-compose"><span>Write a reply...</span><button type="button" onClick={() => setSent(true)}>Send</button></div>
         </div>
       </div>
     </div>

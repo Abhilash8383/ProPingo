@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { useToast } from "@/components/notifications";
-
 const nodes = [
   ["Customer message", "A customer asks about a product"],
   ["Chatbot response", "Propingo sends the available choices"],
@@ -13,7 +11,6 @@ const nodes = [
 
 export function WorkflowDemo() {
   const [active, setActive] = useState(2);
-  const notify = useToast();
   return (
     <div className="container workflow-grid">
       <div>
@@ -24,7 +21,7 @@ export function WorkflowDemo() {
       <div className="workflow">
         <div className="workflow-node-list">
           {nodes.map(([title, copy], index) => (
-            <button type="button" className={active === index ? "workflow-node active" : "workflow-node"} key={title} onClick={() => { setActive(index); notify(`${title} step selected`); }}>
+            <button type="button" className={active === index ? "workflow-node active" : "workflow-node"} key={title} onClick={() => setActive(index)}>
               <span>{index + 1}</span>
               <div><b>{title}</b><small>{copy}</small></div>
             </button>

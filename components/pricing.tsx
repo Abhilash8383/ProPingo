@@ -1,6 +1,4 @@
 import { appUrl, plans } from "@/lib/config";
-import { NotificationLink } from "@/components/notifications";
-
 export function Pricing() {
   return (
     <div className="container">
@@ -17,7 +15,7 @@ export function Pricing() {
             <p className="plan-description">{plan.description}</p>
             <div className="plan-price">{plan.price}<small>/ month</small></div>
             <span className="billed">Billed monthly</span>
-            <NotificationLink className="button plan-button" href={appUrl} message={`Opening Propingo to start ${plan.name}`} delay>Get started</NotificationLink>
+            <a className="button plan-button" href={appUrl}>Get started</a>
             <p className="included">{plan.recommended ? "Everything in Launch, plus" : plan.name === "Advance" ? "Everything in Scale, plus" : "Includes"}</p>
             <ul>
               {plan.features.map((feature) => <li key={feature}>{feature}</li>)}

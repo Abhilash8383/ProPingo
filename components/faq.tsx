@@ -2,8 +2,6 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import { useToast } from "@/components/notifications";
-
 const faqs = [
   ["What is Propingo?", "Propingo is a WhatsApp Business API platform for shared customer conversations, approved message templates, campaigns, automation and contact management."],
   ["How does the WhatsApp Business API work?", "Propingo connects a business to the WhatsApp Business Platform through Meta's official messaging channel. Businesses use approved templates to start conversations and can continue within the applicable messaging window."],
@@ -16,7 +14,6 @@ const faqs = [
 
 export function Faq() {
   const [open, setOpen] = useState(0);
-  const notify = useToast();
   return (
     <div className="container faq-grid">
       <div>
@@ -26,7 +23,7 @@ export function Faq() {
       <div className="faq-list">
         {faqs.map(([question, answer], index) => (
           <div className="faq-item" key={question}>
-            <button type="button" aria-expanded={open === index} onClick={() => { const next = open === index ? -1 : index; setOpen(next); notify(next === -1 ? "FAQ closed" : `${question} expanded`); }}>
+            <button type="button" aria-expanded={open === index} onClick={() => setOpen(open === index ? -1 : index)}>
               <span>{question}</span>
               <ChevronDown size={20} />
             </button>

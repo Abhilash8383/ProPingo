@@ -1,8 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { appUrl } from "@/lib/config";
-import { NotificationLink } from "@/components/notifications";
-
 export function Footer() {
   return (
     <footer className="footer">
@@ -35,7 +33,7 @@ export function Footer() {
           <Link href="/contact">Contact</Link>
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
-          <NotificationLink href={appUrl} message="Opening your Propingo workspace..." delay>Login</NotificationLink>
+          <a href={appUrl}>Login</a>
         </div>
       </div>
       <div className="container footer-bottom">
