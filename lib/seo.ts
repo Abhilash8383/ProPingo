@@ -23,6 +23,7 @@ export function pageMetadata({
     title,
     description,
     alternates: { canonical: path },
+    robots: { "max-image-preview": "large" },
     openGraph: {
       title: socialTitle,
       description,

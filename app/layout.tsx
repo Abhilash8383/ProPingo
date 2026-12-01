@@ -17,11 +17,6 @@ export const metadata: Metadata = {
     template: "%s | Propingo",
   },
   description,
-  robots: {
-    index: true,
-    follow: true,
-    "max-image-preview": "large",
-  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
