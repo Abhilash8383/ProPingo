@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { pageMetadata } from "@/lib/seo";
 import { appUrl } from "@/lib/config";
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Contact",
   description: "Get started with the Propingo WhatsApp Business API platform.",
-  alternates: { canonical: "/contact" },
-};
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (
     <main>
       <section className="inner-hero">
         <div className="container">
-          <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><span>Contact</span></nav>
+          <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]} />
           <p className="eyebrow">Get started</p>
           <h1>Move your WhatsApp conversations into Propingo.</h1>
           <p className="section-lead">Open the application workspace to create an account or access your existing account.</p>

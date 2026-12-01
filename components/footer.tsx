@@ -17,6 +17,7 @@ export function Footer() {
           <Link href="/features/inbox">Team inbox</Link>
           <Link href="/features/whatsapp-campaigns">Campaigns</Link>
           <Link href="/features/chatbot">Chatbot</Link>
+          <Link href="/features/automation">Automation</Link>
           <Link href="/features/message-templates">Templates</Link>
         </div>
         <div>

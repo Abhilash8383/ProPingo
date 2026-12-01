@@ -4,7 +4,7 @@ export const brand = {
   name: "Propingo",
   orange: "#C94E20",
   orangeDark: "#A83D16",
-  url: "https://propingo.in",
+  url: "https://www.propingo.in",
 };
 
 export const plans = [

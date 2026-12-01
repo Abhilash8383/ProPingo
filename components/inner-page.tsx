@@ -1,25 +1,30 @@
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
 import { appUrl } from "@/lib/config";
 export function InnerPage({
-  breadcrumb,
+  breadcrumbs,
   title,
   description,
   eyebrow,
+  heading,
+  example,
   details,
+  related,
 }: {
-  breadcrumb: string;
+  breadcrumbs: { name: string; path: string }[];
   title: string;
   description: string;
   eyebrow: string;
+  heading: string;
+  example: string;
   details: string[];
+  related: { path: string; label: string };
 }) {
   return (
     <main>
       <section className="inner-hero">
         <div className="container">
-          <nav className="breadcrumbs" aria-label="Breadcrumb">
-            <Link href="/">Home</Link><span>/</span><span>{breadcrumb}</span>
-          </nav>
+          <Breadcrumbs items={breadcrumbs} />
           <p className="eyebrow">{eyebrow}</p>
           <h1>{title}</h1>
           <p className="section-lead">{description}</p>
@@ -29,8 +34,9 @@ export function InnerPage({
       <section className="section">
         <div className="container inner-content">
           <div>
-            <p className="eyebrow">What you can manage</p>
-            <h2>A practical workspace for everyday WhatsApp work.</h2>
+            <h2>{heading}</h2>
+            <p className="section-lead">{example}</p>
+            <Link className="text-link" href={related.path}>{related.label}</Link>
           </div>
           <ul className="detail-list">
             {details.map((detail) => <li key={detail}>{detail}</li>)}

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Business Solutions",
-  description: "Use Propingo for real estate, e-commerce, customer support, marketing agencies, education and small businesses.",
-  alternates: { canonical: "/solutions" },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "WhatsApp Business Solutions",
+  description: "Use Propingo for real estate, e-commerce, customer support, marketing agencies, education, and small businesses.",
+  path: "/solutions",
+});
 
 const solutions = [
   ["Real estate", "/solutions/real-estate", "Qualify property leads, share listings and coordinate site visits."],
@@ -21,7 +23,7 @@ export default function SolutionsPage() {
     <main>
       <section className="inner-hero">
         <div className="container">
-          <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><span>Solutions</span></nav>
+          <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Solutions", path: "/solutions" }]} />
           <p className="eyebrow">Propingo solutions</p>
           <h1>WhatsApp communication for the way each business operates.</h1>
           <p className="section-lead">Choose a use case to see how conversations, campaigns and follow-ups can fit into the customer journey.</p>

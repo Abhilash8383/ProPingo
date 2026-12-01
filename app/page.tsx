@@ -4,18 +4,23 @@ import { CampaignDemo } from "@/components/campaign-demo";
 import { WorkflowDemo } from "@/components/workflow-demo";
 import { Pricing } from "@/components/pricing";
 import { Faq } from "@/components/faq";
+import { JsonLd } from "@/components/json-ld";
 import { appUrl } from "@/lib/config";
+import { siteJsonLd } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "WhatsApp Business API Platform",
   description:
-    "Turn WhatsApp conversations into business growth with a shared team inbox, approved templates, campaigns and automation.",
-};
+    "Turn WhatsApp conversations into growth with a shared team inbox, approved campaigns, chatbots, and contact management. Plans from ₹999/month.",
+  path: "/",
+});
 
 export default function Home() {
   return (
     <main>
+      <JsonLd data={siteJsonLd()} />
       <section className="hero section">
         <div className="container hero-grid">
           <div className="hero-copy">

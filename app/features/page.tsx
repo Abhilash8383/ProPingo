@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Features",
-  description: "Explore Propingo team inbox, WhatsApp campaigns, chatbot automation, message templates and contact management.",
-  alternates: { canonical: "/features" },
-};
+export const metadata: Metadata = pageMetadata({
+  title: "WhatsApp Business Features",
+  description: "Explore the Propingo team inbox, WhatsApp campaigns, chatbot automation, message templates, and contact management.",
+  path: "/features",
+});
 
 const features = [
   ["Team inbox", "/features/inbox", "Manage every customer conversation from one shared WhatsApp workspace.", "inbox"],
@@ -82,7 +84,7 @@ export default function FeaturesPage() {
     <main>
       <section className="inner-hero">
         <div className="container">
-          <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><span>Features</span></nav>
+          <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Features", path: "/features" }]} />
           <p className="eyebrow">Propingo features</p>
           <h1>Everything needed to manage WhatsApp conversations.</h1>
           <p className="section-lead">Explore the inbox, campaign, automation and template tools available across the platform.</p>
