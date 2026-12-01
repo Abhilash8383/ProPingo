@@ -1,20 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
   description: "Privacy Policy for ProPingo, operated by Prominds Digital Pvt Ltd.",
-  alternates: { canonical: "/privacy-policy" },
-};
+  path: "/privacy-policy",
+});
 
 export default function PrivacyPolicyPage() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="inner-hero">
         <div className="container">
-          <nav className="breadcrumbs" aria-label="Breadcrumb">
-            <Link href="/">Home</Link><span>/</span><span>Privacy Policy</span>
-          </nav>
+          <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Privacy Policy", path: "/privacy-policy" }]} />
           <p className="eyebrow">Legal</p>
           <h1>Privacy Policy</h1>
           <p className="section-lead">ProPingo by Prominds Digital Pvt Ltd · Last updated: 30 November 2026</p>

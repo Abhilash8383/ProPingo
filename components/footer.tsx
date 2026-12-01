@@ -1,15 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { appUrl } from "@/lib/config";
-import { NotificationLink } from "@/components/notifications";
-
 export function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-grid">
         <div>
           <Link href="/" aria-label="Propingo home" className="footer-brand">
-            <Image src="/brand/logo-black.png" alt="" width={190} height={60} />
+            <Image src="/brand/logo-black.png" alt="" width={2608} height={768} sizes="170px" />
           </Link>
           <p>WhatsApp conversations, campaigns and automation in one platform.</p>
         </div>
@@ -19,6 +17,7 @@ export function Footer() {
           <Link href="/features/inbox">Team inbox</Link>
           <Link href="/features/whatsapp-campaigns">Campaigns</Link>
           <Link href="/features/chatbot">Chatbot</Link>
+          <Link href="/features/automation">Automation</Link>
           <Link href="/features/message-templates">Templates</Link>
         </div>
         <div>
@@ -35,7 +34,7 @@ export function Footer() {
           <Link href="/contact">Contact</Link>
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
-          <NotificationLink href={appUrl} message="Opening your Propingo workspace..." delay>Login</NotificationLink>
+          <a href={appUrl}>Login</a>
         </div>
       </div>
       <div className="container footer-bottom">

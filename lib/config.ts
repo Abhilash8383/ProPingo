@@ -2,9 +2,9 @@ export const appUrl = "https://app.propingo.in";
 
 export const brand = {
   name: "Propingo",
-  orange: "#C94E20",
-  orangeDark: "#A83D16",
-  url: "https://propingo.in",
+  orange: "#B5441A",
+  orangeDark: "#923511",
+  url: "https://www.propingo.in",
 };
 
 export const plans = [
