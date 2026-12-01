@@ -71,8 +71,8 @@ function FeaturePreview({ type }: { type: string }) {
           <span className="template-media" />
           <b>Weekend offers are live</b>
           <p>Shop your favourites and get free delivery.</p>
-          <button type="button" tabIndex={-1}>View products</button>
-          <button type="button" tabIndex={-1}>Not now</button>
+          <span className="template-action">View products</span>
+          <span className="template-action">Not now</span>
         </div>
       </div>
     </div>
@@ -81,7 +81,7 @@ function FeaturePreview({ type }: { type: string }) {
 
 export default function FeaturesPage() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="inner-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Features", path: "/features" }]} />

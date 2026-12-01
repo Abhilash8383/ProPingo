@@ -21,7 +21,7 @@ export function InnerPage({
   related: { path: string; label: string };
 }) {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="inner-hero">
         <div className="container">
           <Breadcrumbs items={breadcrumbs} />

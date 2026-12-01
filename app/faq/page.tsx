@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function FaqPage() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <JsonLd data={faqJsonLd()} />
       <section className="inner-hero">
         <div className="container">

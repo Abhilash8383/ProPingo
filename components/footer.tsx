@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container footer-grid">
         <div>
           <Link href="/" aria-label="Propingo home" className="footer-brand">
-            <Image src="/brand/logo-black.png" alt="" width={190} height={60} />
+            <Image src="/brand/logo-black.png" alt="" width={2608} height={768} sizes="170px" />
           </Link>
           <p>WhatsApp conversations, campaigns and automation in one platform.</p>
         </div>

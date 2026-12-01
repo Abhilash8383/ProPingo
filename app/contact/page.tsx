@@ -10,7 +10,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function ContactPage() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="inner-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }]} />

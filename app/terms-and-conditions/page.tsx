@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function TermsPage() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <section className="inner-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Terms and Conditions", path: "/terms-and-conditions" }]} />
