@@ -8,9 +8,8 @@ export function siteJsonLd() {
         "@type": "Organization",
         "@id": `${brand.url}/#organization`,
         name: "Propingo",
-        legalName: "Prominds Digital Pvt Ltd",
         url: `${brand.url}/`,
-        email: "hello@prominds.digital",
+        email: "hello@propingo.in",
         logo: {
           "@type": "ImageObject",
           url: `${brand.url}/icon-512.png`,
@@ -25,7 +24,7 @@ export function siteJsonLd() {
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
-          email: "hello@prominds.digital",
+          email: "hello@propingo.in",
         },
       },
       {
