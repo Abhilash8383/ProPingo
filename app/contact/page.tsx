@@ -29,9 +29,6 @@ export default function ContactPage() {
               <strong>Email:</strong>{" "}
               <a href="mailto:hello@propingo.in">hello@propingo.in</a>
             </p>
-            <p>
-              <strong>Address:</strong> PDP, A-141, 2nd Floor, Saheed Nagar, Bhubaneswar, Odisha, India
-            </p>
           </div>
         </div>
       </section>

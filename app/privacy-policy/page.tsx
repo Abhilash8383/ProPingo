@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
         <div className="container legal-content">
           <section>
             <h2>1. Who we are</h2>
-            <p>ProPingo (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is operated by PDP, A-141, 2nd Floor, Saheed Nagar, Bhubaneswar, Odisha, India. For privacy questions or requests, contact <a href="mailto:hello@propingo.in">hello@propingo.in</a>.</p>
+            <p>ProPingo (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is operated by PDP. For privacy questions or requests, contact <a href="mailto:hello@propingo.in">hello@propingo.in</a>.</p>
           </section>
 
           <section>

@@ -74,7 +74,7 @@ export default function TermsPage() {
 
           <section>
             <h2>11. Contact</h2>
-            <p>For support or legal questions, email <a href="mailto:hello@propingo.in">hello@propingo.in</a>. PDP, A-141, 2nd Floor, Saheed Nagar, Bhubaneswar, Odisha, India.</p>
+            <p>For support or legal questions, email <a href="mailto:hello@propingo.in">hello@propingo.in</a>.</p>
           </section>
         </div>
       </article>
