@@ -8,24 +8,16 @@ export function siteJsonLd() {
         "@type": "Organization",
         "@id": `${brand.url}/#organization`,
         name: "Propingo",
-        legalName: "Prominds Digital Pvt Ltd",
         url: `${brand.url}/`,
-        email: "hello@prominds.digital",
+        email: "hello@propingo.in",
         logo: {
           "@type": "ImageObject",
           url: `${brand.url}/icon-512.png`,
         },
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "A-141, 2nd Floor, Saheed Nagar",
-          addressLocality: "Bhubaneswar",
-          addressRegion: "Odisha",
-          addressCountry: "IN",
-        },
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
-          email: "hello@prominds.digital",
+          email: "hello@propingo.in",
         },
       },
       {

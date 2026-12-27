@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
-  description: "Privacy Policy for ProPingo, operated by Prominds Digital Pvt Ltd.",
+  description: "Privacy Policy for ProPingo, operated by PDP.",
   path: "/privacy-policy",
 });
 
@@ -16,14 +16,14 @@ export default function PrivacyPolicyPage() {
           <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Privacy Policy", path: "/privacy-policy" }]} />
           <p className="eyebrow">Legal</p>
           <h1>Privacy Policy</h1>
-          <p className="section-lead">ProPingo by Prominds Digital Pvt Ltd · Last updated: 30 November 2026</p>
+          <p className="section-lead">ProPingo by PDP · Last updated: 30 November 2026</p>
         </div>
       </section>
       <article className="section">
         <div className="container legal-content">
           <section>
             <h2>1. Who we are</h2>
-            <p>ProPingo (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is operated by Prominds Digital Pvt Ltd, A-141, 2nd Floor, Saheed Nagar, Bhubaneswar, Odisha, India. For privacy questions or requests, contact <a href="mailto:hello@prominds.digital">hello@prominds.digital</a>.</p>
+            <p>ProPingo (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is operated by PDP. For privacy questions or requests, contact <a href="mailto:hello@propingo.in">hello@propingo.in</a>.</p>
           </section>
 
           <section>
@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2>6. Retention and deletion</h2>
-            <p>We keep account data while your account is active and as needed to provide the service or meet legal obligations. You can email <a href="mailto:hello@prominds.digital">hello@prominds.digital</a> to request account and data deletion. We delete eligible data within 30 days, except records the law requires us to keep. You can disconnect WhatsApp at any time, which revokes our access tokens.</p>
+            <p>We keep account data while your account is active and as needed to provide the service or meet legal obligations. You can email <a href="mailto:hello@propingo.in">hello@propingo.in</a> to request account and data deletion. We delete eligible data within 30 days, except records the law requires us to keep. You can disconnect WhatsApp at any time, which revokes our access tokens.</p>
           </section>
 
           <section>
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2>8. Your rights</h2>
-            <p>Subject to applicable law, you may request access, correction, deletion or withdrawal of consent. For India data-protection requests, contact <a href="mailto:hello@prominds.digital">hello@prominds.digital</a>. We may need to verify your identity before responding.</p>
+            <p>Subject to applicable law, you may request access, correction, deletion or withdrawal of consent. For India data-protection requests, contact <a href="mailto:hello@propingo.in">hello@propingo.in</a>. We may need to verify your identity before responding.</p>
           </section>
 
           <section>

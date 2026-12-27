@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
   title: "Terms and Conditions",
-  description: "Terms and Conditions for ProPingo, operated by Prominds Digital Pvt Ltd.",
+  description: "Terms and Conditions for ProPingo, operated by PDP.",
   path: "/terms-and-conditions",
 });
 
@@ -17,7 +17,7 @@ export default function TermsPage() {
           <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Terms and Conditions", path: "/terms-and-conditions" }]} />
           <p className="eyebrow">Legal</p>
           <h1>Terms and Conditions</h1>
-          <p className="section-lead">ProPingo by Prominds Digital Pvt Ltd · Last updated: 30 November 2026</p>
+          <p className="section-lead">ProPingo by PDP · Last updated: 30 November 2026</p>
         </div>
       </section>
       <article className="section">
@@ -74,7 +74,7 @@ export default function TermsPage() {
 
           <section>
             <h2>11. Contact</h2>
-            <p>For support or legal questions, email <a href="mailto:hello@prominds.digital">hello@prominds.digital</a>. Prominds Digital Pvt Ltd, A-141, 2nd Floor, Saheed Nagar, Bhubaneswar, Odisha, India.</p>
+            <p>For support or legal questions, email <a href="mailto:hello@propingo.in">hello@propingo.in</a>.</p>
           </section>
         </div>
       </article>
